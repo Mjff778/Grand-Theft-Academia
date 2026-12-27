@@ -1,0 +1,26 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+tools/world-pipeline/cache/
+tools/characters/cache/
+.DS_Store
+reference/buildings/
+e2e-shots/__snapshots__/
+e2e-shots/results/
+
+# Not part of the published game: never add these.
+docs/
+.claude/
+CLAUDE.md
+reference/
+tools/
+e2e/
+lab.html
+demo.html
+playwright.config.ts
+src/lab/
+src/demo/
+*.test.ts
+*.test-helpers.ts
+src/**/README.md

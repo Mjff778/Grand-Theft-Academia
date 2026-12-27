@@ -1,0 +1,45 @@
+{
+  "name": "off-the-credit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "world:fetch": "node tools/world-pipeline/fetch-osm.ts && node tools/world-pipeline/fetch-toronto.ts && node tools/world-pipeline/fetch-dem.ts && node tools/world-pipeline/fetch-dem.ts --dsm",
+    "world:build": "node --max-old-space-size=6144 tools/world-pipeline/build-world.ts",
+    "world:ground": "node --max-old-space-size=6144 tools/world-pipeline/build-ground.ts",
+    "world:trees": "node --max-old-space-size=6144 tools/world-pipeline/build-trees.ts",
+    "world:nav": "node tools/world-pipeline/build-nav.ts",
+    "world": "npm run world:fetch && npm run world:build && npm run world:ground && npm run world:trees && npm run world:nav",
+    "streets:draft": "node tools/world-pipeline/street-draft.ts",
+    "characters:fetch": "node tools/characters/fetch.ts",
+    "characters:convert": "node tools/characters/convert.ts",
+    "characters:motions": "node tools/characters/motions.ts"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.6.11",
+    "@types/proj4": "^2.19.0",
+    "@types/shapefile": "^0.6.4",
+    "@types/three": "^0.187.0",
+    "geotiff": "^3.0.5",
+    "happy-dom": "^21.0.4",
+    "polygon-clipping": "^0.15.7",
+    "proj4": "^2.23.0",
+    "shapefile": "^0.6.6",
+    "simplify-js": "^1.2.4",
+    "straight-skeleton": "^3.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
