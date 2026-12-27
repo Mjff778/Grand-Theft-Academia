@@ -1,0 +1,178 @@
+import type { StreetEntry } from '../appearance/street-profile.ts';
+
+const entries: StreetEntry[] = [
+  {
+    osm: 'w261941977', archetype: 'victorian-house', front: [4, -1], note: '138 Huron Street',
+    wall: '#94462f', roof: '#3a3534', trim: '#2a2626', glass: '#3c4650',
+    bands: [{ material: 'brick', mortar: '#b9aea3' }],
+    roofShape: { shape: 'flat', eave: 7 },
+    floors: [
+      { height: 3.4, sill: 1.6, windows: [] },
+      { height: 3.0, windows: [{ at: 1.7, width: 2.2, height: 1.4, panes: [3, 1], lintel: 'none' }], frame: '#2a2626' },
+    ],
+    doors: [
+      { at: 1.0, width: 0.9, height: 2.1, colour: '#2b2b2b', recess: 0.1 },
+      { at: 2.1, width: 0.9, height: 2.1, colour: '#2b2b2b', recess: 0.1 },
+    ],
+    mouldings: { cornice: { colour: '#3a2a2a', height: 0.3, out: 0.45 } },
+    bayWindow: { floors: 2, shape: 'canted', at: 'right', width: 3.0, depth: 0.6, colour: '#5e1f24' },
+  },
+  {
+    osm: 'w1351288970', archetype: 'victorian-house', front: [6, -3], note: '134 Huron Street',
+    wall: '#8594a3', roof: '#50555b', trim: '#f2f2ee',
+    bands: [{ material: 'painted-brick', mortar: '#a2adb8' }],
+    roofShape: { shape: 'flat', eave: 9.5 },
+    floors: [
+      { height: 3.2, windows: [{ at: 3.3, width: 0.6, height: 0.7, sill: 1.4 }] },
+      { height: 3.0, windows: [{ at: 2.9, width: 1.0, height: 1.3, lintel: 'none' }] },
+    ],
+    doors: [{ at: 1.3, width: 0.9, height: 2.1, colour: '#f4f2ec', panels: 3, recess: 0.15 }],
+    porch: { width: 4.6, depth: 2.0, posts: 2, colour: '#f2f2ee' }, steps: 5,
+  },
+  {
+    osm: 'w1351288972', archetype: 'victorian-house', front: [6, 0], note: '132 Huron Street',
+    wall: '#e4e2dc', roof: '#4b4c50', trim: '#ffffff',
+    bands: [{ material: 'painted-brick', mortar: '#cfcbc2' }],
+    roofShape: { shape: 'flat', eave: 9 },
+    floors: [
+      { height: 3.2, windows: [{ at: 1.2, width: 1.4, height: 1.8, panes: [2, 1], lintel: 'none' }] },
+      { height: 3.0, windows: [{ at: 2.0, width: 0.9, height: 1.3 }] },
+    ],
+    doors: [{ at: 2.8, width: 0.9, height: 2.2, colour: '#2a2a2a', glazed: true, recess: 0.2 }],
+    porch: { width: 3, posts: 2, colour: '#e4e2dc' }, steps: 4,
+  },
+  {
+    osm: 'w1351288971', archetype: 'victorian-house', front: [5.5, -3], note: '130 Huron Street',
+    wall: '#9b3f30', roof: '#4a4544', trim: '#efefea',
+    bands: [{ material: 'brick', mortar: '#c2b6a8' }],
+    roofShape: { shape: 'hipped', eave: 7.6, pitch: 40 },
+    floors: [
+      { height: 3.2, windows: [] },
+      { height: 3.0, windows: [{ at: 3.6, width: 0.8, height: 1.4, frame: '#3f7a5a', lintel: '#3f7a5a' }] },
+    ],
+    doors: [{ at: 3.5, width: 0.9, height: 2.1, colour: '#4a3428', glazed: true, recess: 0.2 }],
+    bayWindow: { floors: 2, shape: 'box', at: 'left', width: 2.2, colour: '#6e5546' },
+    porch: { width: 2.2, posts: 2, colour: '#efefea' }, steps: 4,
+    parts: [{ type: 'dormers', at: [[5.4, -2.5]], width: 2.2, body: 0.9, gable: 0.9, depth: 2.5, window: { width: 1.5, height: 0.9 } }],
+  },
+  {
+    osm: 'w1351288969', archetype: 'victorian-house', front: [5.5, 0], note: '128 Huron Street',
+    wall: '#9b3f30', roof: '#4a4544', trim: '#efefea',
+    bands: [{ material: 'brick', mortar: '#c2b6a8' }],
+    roofShape: { shape: 'hipped', eave: 7.6, pitch: 40 },
+    floors: [
+      { height: 3.2, windows: [] },
+      { height: 3.0, windows: [{ at: 1.2, width: 0.8, height: 1.4, frame: '#3f7a5a', lintel: '#3f7a5a' }] },
+    ],
+    doors: [{ at: 1.2, width: 0.9, height: 2.1, colour: '#3a2a24', panels: 3, recess: 0.2 }],
+    bayWindow: { floors: 2, shape: 'box', at: 'right', width: 2.2, colour: '#6e5546' },
+    porch: { width: 2.4, posts: 2, colour: '#efefea' }, steps: 4,
+    parts: [{ type: 'dormers', at: [[5.6, 0.6]], width: 2.2, body: 0.9, gable: 0.9, depth: 2.5, window: { width: 1.5, height: 0.9 } }],
+  },
+  {
+    osm: 'w1351288967', archetype: 'victorian-house', front: [11.5, -3], note: '126 Huron Street',
+    wall: '#8e3a2e', roof: '#463c3a', trim: '#efe7d6',
+    bands: [{ to: 3.4, material: 'brick', mortar: '#bfb2a2' }, { material: 'fishscale', colour: '#7a2e2a' }],
+    roofShape: { shape: 'front-gable', eave: 6.3, pitch: 50, gableFill: 'fishscale', gableColour: '#7a2e2a' },
+    floors: [
+      { height: 3.4, windows: [{ at: 1.3, width: 1.0, height: 1.6 }] },
+      { height: 2.9, sill: 0.8, windows: [{ at: 1.5, width: 0.9, height: 1.5, panes: [2, 2] }, { at: 3.6, width: 0.9, height: 1.5, panes: [2, 2] }], lintel: '#efe7d6' },
+      { height: 2.2, sill: 0.5, windows: [{ at: 2.1, width: 0.7, height: 1.1, panes: [2, 2] }, { at: 3.0, width: 0.7, height: 1.1, panes: [2, 2] }], lintel: 'none' },
+    ],
+    doors: [{ at: 3.7, width: 0.95, height: 2.2, colour: '#4a2a22', head: 'round', transom: 0.5, panels: 2, recess: 0.2 }],
+    porch: { posts: 2, depth: 2.2, colour: '#7a3328' }, steps: 4, bargeboard: '#efe7d6',
+  },
+  {
+    osm: 'w1351288968', archetype: 'victorian-house', front: [11, -4], note: '124 Huron Street',
+    wall: '#8e3a2e', roof: '#463c3a', trim: '#efe7d6',
+    bands: [{ material: 'brick', mortar: '#bfb2a2' }],
+    roofShape: { shape: 'front-gable', eave: 7.2, pitch: 52, gableFill: 'shingle', gableColour: '#8a5a44' },
+    floors: [
+      { height: 3.4, windows: [] },
+      { height: 3.4, sill: 1.0, windows: [{ at: 1.1, width: 0.85, height: 1.5, head: 'segment' }, { at: 3.0, width: 0.85, height: 1.5, head: 'segment' }] },
+      { height: 2.2, sill: 0.4, windows: [{ at: 1.5, width: 0.7, height: 1.1 }, { at: 2.6, width: 0.7, height: 1.1 }], lintel: 'none' },
+    ],
+    doors: [{ at: 3.2, width: 0.95, height: 2.2, colour: '#4a2a22', glazed: true, transom: 0.4, recess: 0.2 }],
+    bayWindow: { floors: 1, shape: 'canted', at: 'left', width: 2.2, colour: '#8e3a2e' },
+    porch: { posts: 2, depth: 2.2, colour: '#d8c8a2' }, steps: 4, bargeboard: '#efe7d6',
+  },
+  {
+    osm: 'w804457392', archetype: 'victorian-house', front: [10.6, -3], note: '122 Huron Street',
+    wall: '#93402f', roof: '#7c3a30', trim: '#e9e4d8',
+    bands: [{ material: 'brick', mortar: '#c0b2a2' }],
+    roofShape: { shape: 'hipped', eave: 6.8, pitch: 40 },
+    floors: [
+      { height: 3.3, windows: [{ at: 3.6, width: 1.4, height: 1.7, head: 'segment', panes: [2, 1] }] },
+      { height: 3.0, windows: [
+        { at: 1.2, width: 0.8, height: 1.5, head: 'segment' }, { at: 2.2, width: 0.8, height: 1.5, head: 'segment' },
+        { at: 4.2, width: 0.8, height: 1.5, head: 'segment' },
+      ] },
+    ],
+    doors: [{ at: 1.2, width: 0.95, height: 2.2, colour: '#3a2622', head: 'round', glazed: true, recess: 0.2 }],
+    mouldings: { courses: [{ at: 3.2, colour: '#e9e4d8' }] },
+    porch: { width: 5, posts: 2, colour: '#f0eee8' }, steps: 3,
+    parts: [{ type: 'dormers', at: [[9.3, -2.7]], width: 2.6, body: 1.2, gable: 1.3, depth: 3, window: { width: 1.6, height: 1.1 } }],
+  },
+  {
+    osm: 'w1351288966', archetype: 'victorian-house', front: [9.5, -2.5], note: '120 Huron Street',
+    wall: '#a2402f', roof: '#4a3f3c', trim: '#f0ede4',
+    bands: [{ material: 'brick', mortar: '#c6b8a6' }],
+    roofShape: { shape: 'front-gable', eave: 6.8, pitch: 55 },
+    floors: [
+      { height: 3.4, windows: [] },
+      { height: 3.2, sill: 1.0, windows: [{ at: 2.0, width: 1.3, height: 1.7, head: 'segment', panes: [2, 1] }, { at: 4.9, width: 0.75, height: 1.6, head: 'segment' }], lintel: '#e4ddd0' },
+      { height: 2.2, sill: 0.4, windows: [{ at: 2.0, width: 0.7, height: 1.2, head: 'round' }], lintel: 'none' },
+    ],
+    doors: [{ at: 4.9, width: 0.95, height: 2.3, colour: '#a07a4a', panels: 3, transom: 0.3, surround: { kind: 'pediment', colour: '#f0ede4' } }],
+    bayWindow: { floors: 1, shape: 'canted', at: 'left', width: 2.6, colour: '#a2402f' },
+    steps: 3, bargeboard: '#f0ede4',
+  },
+  {
+    osm: 'w1351288964', archetype: 'victorian-house', front: [8, -2.5], note: '118 Huron Street',
+    wall: '#6f7f8e', roof: '#3f4448', trim: '#f2f2ee',
+    bands: [{ material: 'siding', colour: '#6f7f8e' }],
+    roofShape: { shape: 'side-gable', eave: 6.4, pitch: 45 },
+    floors: [
+      { height: 3.2, windows: [{ at: 3.9, width: 0.8, height: 1.7 }] },
+      { height: 3.0, windows: [{ at: 1.6, width: 0.8, height: 1.4, head: 'segment' }, { at: 3.9, width: 0.8, height: 1.4, head: 'segment' }] },
+    ],
+    doors: [{ at: 1.5, width: 0.9, height: 2.2, colour: '#3a3030', transom: 0.35, surround: { kind: 'hood', colour: '#e8e8e4' } }],
+    steps: 3,
+  },
+  {
+    osm: 'w1351288965', archetype: 'victorian-house', front: [8.4, -2], note: '116 Huron Street',
+    wall: '#6f7f8e', roof: '#3f4448', trim: '#f2f2ee',
+    bands: [{ material: 'siding', colour: '#6f7f8e' }],
+    roofShape: { shape: 'side-gable', eave: 6.4, pitch: 45 },
+    floors: [
+      { height: 3.2, windows: [{ at: 1.6, width: 0.8, height: 1.7 }] },
+      { height: 3.0, windows: [{ at: 1.6, width: 0.8, height: 1.4, head: 'segment' }, { at: 3.9, width: 0.8, height: 1.4, head: 'segment' }] },
+    ],
+    doors: [{ at: 4.0, width: 0.9, height: 2.2, colour: '#5a3a2a', transom: 0.35, surround: { kind: 'hood', colour: '#e8e8e4' } }],
+    steps: 3,
+  },
+  {
+    osm: 'w804457351', archetype: 'victorian-house', front: [9.5, -1], note: '114 Huron Street',
+    wall: '#7e2e26', roof: '#3c3a3a', trim: '#f2f0ea',
+    bands: [{ material: 'brick', mortar: '#b6a796' }],
+    roofShape: { shape: 'front-gable', eave: 7, pitch: 58 },
+    floors: [
+      { height: 3.4, windows: [] },
+      { height: 3.4, sill: 1.0, windows: [{ at: 0.95, width: 0.55, height: 1.7, head: 'segment' }, { at: 1.95, width: 0.55, height: 1.7, head: 'segment' }], lintel: '#2f6a52' },
+      { height: 2.0, sill: 0.3, windows: [{ at: 1.45, width: 0.6, height: 1.1, head: 'round' }], lintel: 'none' },
+    ],
+    bayWindow: { floors: 1, shape: 'canted', at: 'left', width: 2.4, colour: '#7e2e26' },
+    steps: 2, bargeboard: '#f2f0ea',
+  },
+  {
+    osm: 'w1494114886', archetype: 'victorian-house', front: [2.5, -1], note: '112 Huron Street',
+    wall: '#e8e6e0', roof: '#4e4e52', trim: '#3a3a3a',
+    bands: [
+      { to: 3, material: 'brick', colour: '#9a4434', mortar: '#c4b4a4', window: { width: 0.9, height: 1.4 }, floor: 3, firstSill: 1 },
+      { material: 'siding', colour: '#e8e6e0', window: { width: 0.9, height: 1.5 }, floor: 3 },
+    ],
+    roofShape: { shape: 'side-gable', pitch: 35 },
+  },
+];
+
+export default entries;
