@@ -1,4 +1,4 @@
-# Grand Theft Academia
+# Honk Patrol
 
 ![The campus at sunset, from the air](screenshots/01-sunset-overview.jpg)
 
